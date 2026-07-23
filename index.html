@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumaré | Sucos e Vitaminas - Pão de Queijo por R$ 1,00</title>
+
+    <!-- SEO & Meta Tags -->
+    <meta name="description"
+        content="Aproveite o melhor pão de queijo quentinho por apenas R$ 1,00 na Sumaré Sucos e Vitaminas! Vitaminas de açaí, sucos naturais e caldo de cana gelado.">
+    <meta name="keywords"
+        content="Sumaré, Pão de Queijo 1 Real, Sucos Naturais, Açaí, Caldo de Cana, Salgados, Coxinha">
+
+    <!-- Open Graph (Redes Sociais) -->
+    <meta property="og:title" content="Sumaré | Sucos e Vitaminas - Pão de Queijo a R$ 1,00">
+    <meta property="og:description"
+        content="Lanche rápido, saboroso e com o melhor preço da região. Confira nosso cardápio!">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Menu Nav -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <h1>SUMARÉ</h1>
+                <span>Sucos e Vitaminas</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#destaque" class="nav-link">Pão de Queijo R$ 1</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <a href="https://wa.me/5531991383436?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank"
+                    class="btn btn-accent btn-nav">
+                    Fazer Pedido
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="badge">O Queridinho da Cidade</span>
+                <h2>Pão de Queijo Quentinho por apenas <span class="highlight-price">R$ 1,00</span>!</h2>
+                <p>Combine com nossas vitaminas de açaí, sucos 100% naturais ou um caldo de cana geladinho. O combo
+                    perfeito para o seu dia!</p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">Ver Cardápio Completo</a>
+                    <a href="https://wa.me/5531991383436" target="_blank" class="btn btn-outline">WhatsApp: (31) 9
+                        9138-3436</a>
+                </div>
+            </div>
+            <div class="hero-image-placeholder">
+                <div class="placeholder-box hero-placeholder">
+                    <span>[ Foto Destaque: Pão de Queijo & Sucos ]</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Destaque R$ 1,00 -->
+    <section id="destaque" class="banner-promo">
+        <div class="container banner-content">
+            <div class="promo-info">
+                <h3>Impossível comer um só! 🧀</h3>
+                <p>Assado na hora, crocante por fora e macio por dentro.</p>
+            </div>
+            <div class="promo-price-tag">
+                <span>Apenas</span>
+                <strong>R$ 1,00</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nosso Cardápio</h2>
+                <p>Escolha seus favoritos e monte seu lanche</p>
+            </div>
+
+            <!-- Filtros de Categoria -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="salgados">Salgados</button>
+                <button class="filter-btn" data-category="bebidas">Bebidas</button>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div class="menu-grid">
+
+                <!-- Produto 1: Pão de Queijo -->
+                <article class="card-product" data-category="salgados">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Pão de Queijo ]</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Carro-Chefe</span>
+                        <h3>Pão de Queijo</h3>
+                        <p>Tradicional receita mineira, sempre quentinho.</p>
+                        <div class="card-footer">
+                            <span class="price">R$ 1,00 <small>/ un</small></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 2: Coxinha -->
+                <article class="card-product" data-category="salgados">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Coxinha ]</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Coxinha de Frango</h3>
+                        <p>Massa leve e recheio bem temperado.</p>
+                        <div class="card-footer">
+                            <span class="price">R$ 6,00</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 3: Empada -->
+                <article class="card-product" data-category="salgados">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Empada ]</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Empada</h3>
+                        <p>Massa podre que derrete na boca. Diversos sabores.</p>
+                        <div class="card-footer">
+                            <span class="price">R$ 6,00</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 4: Torta Recheada -->
+                <article class="card-product" data-category="salgados">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Torta Recheada ]</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Fatia de Torta Recheada</h3>
+                        <p>Fatia generosa com recheio cremoso.</p>
+                        <div class="card-footer">
+                            <span class="price">R$ 8,00</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 5: Vitamina de Açaí -->
+                <article class="card-product" data-category="bebidas">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Vitamina Açaí ]</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">Refrescante</span>
+                        <h3>Vitamina de Açaí</h3>
+                        <p>Açaí batido na hora, super cremoso.</p>
+                        <div class="size-options">
+                            <span>300ml: <strong>R$ 8,00</strong></span>
+                            <span>500ml: <strong>R$ 12,00</strong></span>
+                            <span>700ml: <strong>R$ 15,00</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 6: Sucos Naturais -->
+                <article class="card-product" data-category="bebidas">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Sucos Naturais ]</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sucos de Frutas Naturais</h3>
+                        <p>Laranja, Maracujá, Acerola, Morango e Abacaxi.</p>
+                        <div class="size-options">
+                            <span>300ml: <strong>R$ 6,00</strong></span>
+                            <span>500ml: <strong>R$ 9,00</strong></span>
+                            <span>700ml: <strong>R$ 12,00</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 7: Caldo de Cana -->
+                <article class="card-product" data-category="bebidas">
+                    <div class="placeholder-box card-img">
+                        <span>[ Foto: Caldo de Cana ]</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Caldo de Cana Geladinho</h3>
+                        <p>Moído na hora, puro ou com limão/abacaxi.</p>
+                        <div class="size-options">
+                            <span>300ml: <strong>R$ 5,00</strong></span>
+                            <span>500ml: <strong>R$ 7,00</strong></span>
+                            <span>700ml: <strong>R$ 10,00</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Vem pra Sumaré!</h2>
+                <p>Faça seu pedido antecipado ou venha nos visitar para um lanche rápido.</p>
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <strong>Telefone / WhatsApp:</strong>
+                        <p>(31) 9 9138-3436</p>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Horário de Funcionamento:</strong>
+                        <p>Segunda a Sábado: 06:30 às 19:00</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5531991383436" target="_blank" class="btn btn-whatsapp">
+                    Chamar no WhatsApp
+                </a>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <h3>Envie uma Mensagem</h3>
+                <div class="form-group">
+                    <label for="nome">Seu Nome</label>
+                    <input type="text" id="nome" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Sua Mensagem</label>
+                    <textarea id="mensagem" rows="4" required
+                        placeholder="Ex: Gostaria de encomendar 20 pães de queijo..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Sumaré Sucos e Vitaminas. Todos os direitos reservados.</p>
+            <p>O melhor Pão de Queijo a R$ 1,00 da região!</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,487 @@
+/* --- RESET E VARIÁVEIS --- */
+:root {
+    --primary-purple: #4A154B;
+    --accent-purple: #8A2BE2;
+    --bright-purple: #A855F7;
+    --gold-yellow: #FFB800;
+    --bg-light: #FAF8FC;
+    --white: #FFFFFF;
+    --text-dark: #1C1917;
+    --text-muted: #666666;
+    --placeholder-bg: #E9E1F0;
+    --border-color: #E2D5ED;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- QUADROS EM BRANCO (PLACEHOLDERS) --- */
+.placeholder-box {
+    background-color: var(--placeholder-bg);
+    border: 2px dashed var(--accent-purple);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-purple);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+.hero-placeholder {
+    height: 320px;
+}
+
+.card-img {
+    height: 180px;
+}
+
+/* --- BOTÕES --- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-purple);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-purple);
+}
+
+.btn-accent {
+    background-color: var(--gold-yellow);
+    color: var(--primary-purple);
+}
+
+.btn-accent:hover {
+    background-color: #e0a200;
+}
+
+.btn-outline {
+    border: 2px solid var(--accent-purple);
+    color: var(--accent-purple);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--accent-purple);
+    color: var(--white);
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: var(--white);
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebc57;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* --- HEADER --- */
+.header {
+    background-color: var(--primary-purple);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h1 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--gold-yellow);
+    line-height: 1;
+}
+
+.logo span {
+    font-size: 0.8rem;
+    color: var(--white);
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-link {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold-yellow);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: var(--white);
+    position: relative;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 3px;
+    background: var(--white);
+    left: 0;
+}
+
+.hamburger::before {
+    top: -8px;
+}
+
+.hamburger::after {
+    top: 8px;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    padding: 60px 0;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.badge {
+    background-color: rgba(138, 43, 226, 0.1);
+    color: var(--accent-purple);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.hero-text h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin: 15px 0;
+    color: var(--primary-purple);
+}
+
+.highlight-price {
+    color: var(--gold-yellow);
+    background-color: var(--primary-purple);
+    padding: 0 10px;
+    border-radius: 6px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+/* --- BANNER PROMO (R$ 1,00) --- */
+.banner-promo {
+    background: linear-gradient(135deg, var(--primary-purple), var(--accent-purple));
+    color: var(--white);
+    padding: 30px 0;
+    margin: 20px 0;
+}
+
+.banner-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.promo-info h3 {
+    font-size: 1.8rem;
+    font-family: var(--font-heading);
+}
+
+.promo-price-tag {
+    background-color: var(--gold-yellow);
+    color: var(--primary-purple);
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.promo-price-tag span {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.promo-price-tag strong {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+/* --- CARDÁPIO --- */
+.menu-section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--primary-purple);
+}
+
+.category-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    border: 1px solid var(--border-color);
+    background: var(--white);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--primary-purple);
+    color: var(--white);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card-product {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-tag {
+    font-size: 0.75rem;
+    background: #FFF3C4;
+    color: #906000;
+    padding: 3px 8px;
+    border-radius: 4px;
+    width: fit-content;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.card-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+    color: var(--primary-purple);
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-purple);
+}
+
+.size-options {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.85rem;
+    background-color: var(--bg-light);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* --- CONTATO --- */
+.contact-section {
+    background-color: var(--white);
+    padding: 60px 0;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h2 {
+    font-family: var(--font-heading);
+    color: var(--primary-purple);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    margin: 20px 0;
+}
+
+.contact-form {
+    background-color: var(--bg-light);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: var(--primary-purple);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* --- RESPONSIVIDADE (MOBILE & TABLET) --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--primary-purple);
+        flex-direction: column;
+        padding: 20px;
+        display: none;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+}
